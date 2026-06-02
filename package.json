@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "gantt-task-react": "^0.3.9",
+    "react-calendar": "^6.0.0",
+    "recharts": "^3.8.0"
+  }
+}
